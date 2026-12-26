@@ -239,9 +239,27 @@ export default function App() {
               <p className="eyebrow">OUR PROMISE</p>
               <h3 id="disclosure-title">We stay independent on purpose.</h3>
               <p>{SITE_META.fundingDisclosure}</p>
-              <div className="connect-cta">
-                <p>Want this set up for your team? Fixed-price workflow setup and custom guides.</p>
-                <a className="copy-button" href="https://ericscott.ai/connect">
+              <div
+                className="connect-cta"
+                style={{
+                  marginTop: "1.25rem",
+                  paddingTop: "1rem",
+                  borderTop: "1px solid rgba(255,255,255,0.18)",
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "0.75rem",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                }}
+              >
+                <p style={{ margin: 0 }}>
+                  Want this set up for your team? Fixed-price workflow setup and custom guides.
+                </p>
+                <a
+                  className="copy-button"
+                  href="https://ericscott.ai/connect"
+                  style={{ display: "inline-block", textDecoration: "none", whiteSpace: "nowrap" }}
+                >
                   Book a quick chat <span aria-hidden="true">→</span>
                 </a>
               </div>
