@@ -6,11 +6,15 @@ export const SITE_META = {
   brand: "learn.ericscott.ai",
   lastVerified: "December 26, 2026",
   fundingDisclosure:
-    "No paid sponsors, no affiliate kickbacks, and no hidden ad placements. Every tool recommendation here is tested and listed plainly by Aspects Media Group LLC.",
+    "No paid sponsors, no affiliate kickbacks, and no hidden ad placements. Eric Scott at Aspects Media Group LLC tests every workflow on real client work before publishing it here.",
   changeLog: [
     {
       date: "December 26, 2026",
       note: "Day-1 launch data added for Video & Creative and Business Ops & Admin.",
+    },
+    {
+      date: "December 26, 2026",
+      note: "Tightened copy, named Eric Scott in the trust disclosure, and added time estimates plus 'not for' guardrails to both guides.",
     },
   ],
 };
@@ -20,7 +24,7 @@ export const STARTER_DOMAINS = [
     id: "video-creative",
     title: "Video & Creative",
     tagline:
-      "Turn rough phone clips, raw ideas, or messy scripts into clean hooks, edits, and posts—without sounding like a robot.",
+      "Turn rough phone clips or messy scripts into hooks and posts that still sound like you. (Takes 4–6 min · Not for long interviews or scripted documentaries.)",
     whereToGo: [
       {
         name: "Gemini / ChatGPT (Script & Hook Structuring)",
@@ -57,7 +61,7 @@ Do not use buzzwords like "game-changer," "unlock," or "dive in."`,
       "Does it still sound like you talking out loud?",
       "Is the main point clear inside the first 3 seconds?",
       "Did it cut filler words without inventing claims you didn't make?",
-      "Is there a clear, single next step at the end?",
+      "Is there a clear, single next step at the end? (Next: record or drop the trimmed script into CapCut.)",
     ],
     lastVerified: "December 26, 2026",
   },
@@ -65,7 +69,7 @@ Do not use buzzwords like "game-changer," "unlock," or "dive in."`,
     id: "business-ops-admin",
     title: "Business Ops & Admin",
     tagline:
-      "Clear out repetitive emails, messy notes, quotes, and weekly admin noise in minutes instead of losing your evening.",
+      "Clear out repetitive emails, messy notes, and quotes in minutes instead of losing your evening. (Takes 3–5 min · Not for legal, HR, or contract disputes.)",
     whereToGo: [
       {
         name: "Google Workspace / Gmail (Built-in drafts & organization)",
@@ -102,7 +106,7 @@ Rules:
       "Can a busy person read the whole email in under 20 seconds?",
       "Did the AI avoid making up prices, dates, or promises you didn't approve?",
       "Is the ask at the bottom easy to answer in one line?",
-      "Are zero placeholder brackets left behind before you hit send?",
+      "Are zero placeholder brackets left behind before you hit send? (Next: paste into Gmail and send.)",
     ],
     lastVerified: "December 26, 2026",
   },
